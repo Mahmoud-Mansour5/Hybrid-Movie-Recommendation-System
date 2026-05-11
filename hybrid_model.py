@@ -77,5 +77,4 @@ def hybrid_recommendation(user_id, title, top_n=10):
     ].head(top_n)
 
 
-# اختبار
 print(hybrid_recommendation(1, "Toy Story (1995)"))
