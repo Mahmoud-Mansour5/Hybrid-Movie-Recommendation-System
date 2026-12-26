@@ -13,6 +13,9 @@
 
 </div>
 
+![Hybrid movie recommender](preview-hybrid.png)
+
+
 ---
 
 ## 📑 Table of Contents
@@ -50,7 +53,7 @@ By combining both, the hybrid engine achieves better accuracy and broader covera
 
 ## 🎬 Live Demo
 
-> *(Add your Streamlit Cloud deployment link here)*
+**[hybrid-movie-recommendation-system-mma.streamlit.app](https://hybrid-movie-recommendation-system-mma.streamlit.app/)**
 
 ---
 
@@ -213,7 +216,7 @@ Hybrid-Movie-Recommendation/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/Hybrid-Movie-Recommendation.git
+git clone https://github.com/Mahmoud-Mansour5/Hybrid-Movie-Recommendation-System.git
 cd Hybrid-Movie-Recommendation
 ```
 
